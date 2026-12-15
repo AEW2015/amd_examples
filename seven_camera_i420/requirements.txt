@@ -1,0 +1,5 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+nbformat>=5.9
+ipython>=8
+jupyterlab>=4

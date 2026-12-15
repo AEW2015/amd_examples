@@ -1,0 +1,21 @@
+project,diagram,instance,vlnv,settings
+capture,packet_tx,bytes_out,xilinx.com:ip:axis_dwidth_converter:1.1,HAS_TKEEP=1 HAS_TLAST=1 M_TDATA_NUM_BYTES=1 S_TDATA_NUM_BYTES=8
+capture,packet_tx,packets,xilinx.com:ip:axis_data_fifo:2.0,FIFO_DEPTH=1024 FIFO_MEMORY_TYPE=block FIFO_MODE=2 HAS_PROG_FULL=1 HAS_RD_DATA_COUNT=1 HAS_TKEEP=1 HAS_WR_DATA_COUNT=1 IS_ACLK_ASYNC=1 PROG_FULL_THRESH=768 TDATA_NUM_BYTES=8
+capture,quad_video,camA_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1296 MAX_DATA_WIDTH=10 MAX_ROWS=972 SAMPLES_PER_CLOCK=2
+capture,quad_video,camA_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1296 C_MAX_DATA_WIDTH=10 C_MAX_ROWS=972 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+capture,quad_video,camB_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1296 MAX_DATA_WIDTH=10 MAX_ROWS=972 SAMPLES_PER_CLOCK=2
+capture,quad_video,camB_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1296 C_MAX_DATA_WIDTH=10 C_MAX_ROWS=972 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+capture,quad_video,camC_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1296 MAX_DATA_WIDTH=10 MAX_ROWS=972 SAMPLES_PER_CLOCK=2
+capture,quad_video,camC_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1296 C_MAX_DATA_WIDTH=10 C_MAX_ROWS=972 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+capture,quad_video,camD_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1296 MAX_DATA_WIDTH=10 MAX_ROWS=972 SAMPLES_PER_CLOCK=2
+capture,quad_video,camD_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1296 C_MAX_DATA_WIDTH=10 C_MAX_ROWS=972 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+host,local_video,parallel_fifo,xilinx.com:ip:axis_data_fifo:2.0,FIFO_DEPTH=1024 FIFO_MEMORY_TYPE=block HAS_TLAST=1 TDATA_NUM_BYTES=4 TUSER_WIDTH=1
+host,local_video,sensor0_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1920 MAX_DATA_WIDTH=12 MAX_ROWS=1080 SAMPLES_PER_CLOCK=2
+host,local_video,sensor0_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1920 C_MAX_DATA_WIDTH=12 C_MAX_ROWS=1080 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+host,local_video,sensor1_bayer,xilinx.com:ip:v_demosaic:1.1,MAX_COLS=1920 MAX_DATA_WIDTH=10 MAX_ROWS=1080 SAMPLES_PER_CLOCK=2
+host,local_video,sensor1_color,xilinx.com:ip:v_proc_ss:2.3,C_MAX_COLS=1920 C_MAX_DATA_WIDTH=10 C_MAX_ROWS=1080 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+host,pcie_stream,dma,xilinx.com:ip:xdma:4.2,pl_link_cap_max_link_speed=8.0_GT/s pl_link_cap_max_link_width=X4 xdma_axi_intf_mm=AXI_Stream xdma_rnum_chnl=1 xdma_wnum_chnl=1
+host,pcie_stream,dma_usr_irq_req_tie,xilinx.com:ip:xlconstant:1.1,CONST_VAL=0 CONST_WIDTH=1
+host,planar_video,convert,xilinx.com:ip:v_proc_ss:2.3,C_COLORSPACE_SUPPORT=0 C_MAX_COLS=1920 C_MAX_DATA_WIDTH=8 C_MAX_ROWS=1080 C_SAMPLES_PER_CLK=2 C_TOPOLOGY=3
+host,planar_video,pattern,xilinx.com:ip:v_tpg:8.2,HAS_AXI4S_SLAVE=1 MAX_COLS=1920 MAX_DATA_WIDTH=8 MAX_ROWS=1080 SAMPLES_PER_CLOCK=2
+host,planar_video,writer,xilinx.com:ip:v_frmbuf_wr:3.1,HAS_Y_U_V8_420=1 MAX_COLS=1920 MAX_DATA_WIDTH=8 MAX_ROWS=1080 SAMPLES_PER_CLOCK=2

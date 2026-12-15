@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Trace frame 42 · I420 memory lab</title>
+<style>
+:root{color-scheme:light dark;--rule:color-mix(in srgb,CanvasText 18%,Canvas);--quiet:color-mix(in srgb,CanvasText 75%,Canvas);--ink:light-dark(#145384,#9ad6ff);--y:light-dark(#19639b,#7ac8fd);--u:light-dark(#007862,#62dac0);--v:light-dark(#88541d,#ffc981)}
+body{margin:0 auto;padding:clamp(12px,4vw,46px);max-width:850px;font:1rem/1.5 system-ui;color:CanvasText;background:Canvas}
+h1,h2,p{margin:0 0 .4rem}h1{font-size:clamp(1.5rem,5vw,2.1rem);letter-spacing:-.035em}h2{font-size:1.08rem}p,.small{color:var(--quiet)}
+section{margin-top:1.5rem}header{border-bottom:1px solid var(--rule);padding-bottom:1rem}
+.kicker{font-size:.85rem;letter-spacing:.1em;font-weight:600;color:var(--ink)}
+header p:last-child{max-width:68ch}input{width:100%;accent-color:var(--ink);margin:0;min-height:32px}
+code,output{font-variant-numeric:tabular-nums}output{font-weight:600;color:var(--ink)}
+.controls{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;align-items:center}
+button{min-height:40px;border-radius:6px;color:CanvasText;background:Canvas;border:1px solid var(--rule);padding:.4rem .7rem;font:inherit}
+button:hover{background:color-mix(in srgb,CanvasText 6%,Canvas)}
+.jump{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.7rem}
+.map{display:grid;grid-template-columns:4fr 1fr 1fr;position:relative;gap:0;margin-top:.4rem}
+.map div{background:color-mix(in srgb,var(--tone) 15%,Canvas);text-align:center;padding:.6rem 0;border-bottom:4px solid var(--tone);font-weight:600}
+.map i{position:absolute;background:CanvasText;width:max(2px,.875%);height:100%;top:0;opacity:.85}
+.grid{display:grid;grid-template-columns:1fr 1.3fr 2fr;gap:.4rem 1.1rem;align-items:center;padding:.65rem 0;border-bottom:1px solid var(--rule)}
+.grid code{font-size:.95rem;overflow-wrap:anywhere}.grid .name{font-weight:600}
+.meta{display:flex;gap:.3rem 1.5rem;flex-wrap:wrap;margin:.9rem 0;color:var(--quiet)}
+#status{font-weight:600;color:var(--ink)}
+@media(max-width:670px){.grid{grid-template-columns:1fr auto}.grid code:last-child{grid-column:1/-1}.legend{display:none}button{min-height:44px}}
+</style>
+<main id="packet-lab">
+<noscript>Enable JavaScript to inspect the saved records.</noscript>
+<header>
+<p class="kicker">I420 &nbsp; / &nbsp; XSIM REPLAY &nbsp; / &nbsp; FRAME 42</p>
+<h1>Follow a frame into host memory</h1>
+<p>Follow one synthetic 320 × 240 I420 frame from a simulated writer through Ethernet records into host memory. Move the slider or jump to a plane boundary. All offsets start at zero.</p>
+</header>
+<section>
+<div class="controls"><label for="record">PCR1 record index</label><output id="index" for="record"></output></div>
+<div class="map" role="img" aria-label="The I420 frame contains 76,800 Y bytes, 19,200 U bytes and 19,200 V bytes. The marker tracks the selected record.">
+<div style="--tone:var(--y)">Y</div><div style="--tone:var(--u)">U</div><div style="--tone:var(--v)">V</div><i id="marker"></i>
+</div>
+<input type="range" id="record" min="0" max="114" value="76" step="1">
+<div class="jump"><button data-n="0">First</button><button data-n="76">Y to U</button><button data-n="95">U to V</button><button data-n="114">Last</button></div>
+<div id="position" aria-live="polite"></div>
+<div class="meta"><span id="length"></span><span id="crc"></span><span id="flags"></span></div>
+</section>
+<section>
+<h2>Compare the payload</h2>
+<div class="controls"><label for="offset">First byte in the sample</label><output id="sample" for="offset"></output></div>
+<input type="range" id="offset" min="0" step="1" value="0">
+<div class="grid legend small"><span>Capture</span><span>Byte offset</span><span>Eight payload bytes in order</span></div>
+<div class="grid"><span class="name">Writer</span><code id="a0"></code><code id="d0"></code></div>
+<div class="grid"><span class="name">Ethernet</span><code id="a1"></code><code id="d1"></code></div>
+<div class="grid"><span class="name">Host RAM</span><code id="a2"></code><code id="d2"></code></div>
+<div class="meta"><span id="status" aria-live="polite"></span></div>
+<p>The Ethernet offset includes the preamble, delimiter, Ethernet header and 16-byte PCR1 header. Each host slot starts with the PCR1 header. The receiver sets flag bit 15 in the host header. Bit 0 marks the last record.</p>
+</section>
+</main>
+<script>
+(async () => {
+ const root=document.getElementById("packet-lab");
+ const el=id=>root.querySelector("#"+id);
+ // The embedded gzip holds the checked writer, Ethernet and host streams in order.
+ const packed="H4sIAAAAAAAC/+2dfZyVZZnH58AqIu4yiS4pAlOAqKAgqBQYIiokFbCgmLqgIZGBkaLiyyqBORkqxkuzCUINESWsIKOSgJhjKvm64oaKioEvkZqardRqUrR6f/bZD+cznnvO/M7L98z5zecz/z/f53q+93me676u665s988HHdL5090O63HU0cf06/+5QScNOfWLI0ad/uWzx31lwtcmfePCi6ddcdW3rqn+7g03zf3+DxYurl360+W33X7HmrX3/OL+B3/16BObfv3Mc1u3vfzb137/9h93/s9f/lrRcu/W+7Xd/8BPduj0qa7djziyd9/jPnv8CYNP+fwXhv/LaWecNfbc8yZ+/YJvTr308n+bPvPa666fPWf+vy9Y9KMfL7v1P1bV3XX3+nvrH9j4yONP/tfTW174zUuv/u6Nt95598/v79rdYq992vzTJw5of3DHqi6HHt6zV59jPzNg4IknDx32pZGjx5z5r+eM/+r5k6dcdMllV14949vfmXXj9+bV3HzLD5f85GcrVq6+8+frNtz3y4cefuw/n9r87PMvbn9lx+tv/uG///TeB39L/UOrff+xUuQHXlJJhaQ8npL8hcTiavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7Gb3E1four8Vtcjd/iavwWV+O3uBq/xdX4La7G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";
+ const input=Uint8Array.from(atob(packed),c=>c.charCodeAt(0));
+ const stream=new Blob([input]).stream().pipeThrough(new DecompressionStream("gzip"));
+ const data=new Uint8Array(await new Response(stream).arrayBuffer());
+ if(data.length!==115200+120750+117760)throw Error("Invalid replay length");
+ const raw=data.slice(0,115200),wire=data.slice(115200,235950),host=data.slice(235950);
+ const hex=(x,len=2)=>x.toString(16).padStart(len,"0").toUpperCase();
+ const text=(id,value)=>el(id).textContent=value;
+ const pos=el("record"),off=el("offset");
+ function crc32(bytes){
+   let c=0xffffffff;
+   for(const b of bytes){c^=b;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}
+   return (~c)>>>0;
+ }
+ function render(){
+   const n=Number(pos.value), w=n*1050, h=n*1024;
+   const hdr=new DataView(wire.buffer,w+22,16);
+   const at=hdr.getUint32(8,true), size=hdr.getUint16(12,true), end=at+size;
+   text("index",n+" of 114");
+   el("marker").style.left=(at/raw.length*100)+"%";
+   el("marker").style.width="max(2px,"+(size/raw.length*100)+"%)";
+   const parts=[];
+   for(const [p,a,b] of [["Y",0,76800],["U",76800,96000],["V",96000,115200]]){
+     const count=Math.min(end,b)-Math.max(at,a);
+     if(count>0)parts.push(count+" "+p+" bytes");
+   }
+   text("position","Frame bytes "+at.toLocaleString("en-US")+"–"+(end-1).toLocaleString("en-US")+" · "+parts.join(" + "));
+   text("length",size+" payload · "+(1008-size)+" padding");
+   const fcs=new DataView(wire.buffer,w+1046,4).getUint32(0,true);
+   const good=crc32(wire.subarray(w+8,w+1046))===fcs;
+   text("crc","FCS "+hex(fcs,8)+(good?" ✓":" failed"));
+   text("flags","Flags 0x"+hex(hdr.getUint16(14,true),4)+" → 0x"+hex(new DataView(host.buffer,h+14,2).getUint16(0,true),4));
+   off.max=String(size-8);
+   const start=Math.min(Number(off.value),size-8);
+   text("sample",start+"–"+(start+7)+" of "+size+" bytes");
+   const bases=[at,w+38,h+16], labels=["Frame +"+(at+start),"Packet +"+(38+start),"Ring +"+(h+16+start)];
+   [raw,wire,host].forEach((arr,i)=>{
+      const j=bases[i]+start;
+      text("a"+i,labels[i]);
+      text("d"+i,Array.from(arr.subarray(j,j+8),b=>hex(b)).join(" "));
+   });
+   let matches=0;
+   for(let j=0;j<size;j++)if(raw[at+j]===wire[w+38+j]&&raw[at+j]===host[h+16+j])matches++;
+   text("status",matches===size&&good?"All "+size+" payload bytes match across the three captures.":"Check the captured data.");
+ }
+ function select(){off.value="0";render()}
+ pos.addEventListener("input",select);
+ off.addEventListener("input",render);
+ root.querySelectorAll("button[data-n]").forEach(button=>button.addEventListener("click",()=>{pos.value=button.dataset.n;select()}));
+ render();
+})().catch(error=>{
+ document.getElementById("status").textContent="Replay unavailable. Use a browser with gzip DecompressionStream support. "+error.message;
+});
+</script>
+</html>

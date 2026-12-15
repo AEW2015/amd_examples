@@ -1,0 +1,37 @@
+{
+  "seconds": 60.00008054898353,
+  "luma_comparison": "full",
+  "complete_frames": {
+    "local1": 1798,
+    "local3": 1791,
+    "mosaic": 1800,
+    "local2": 1799
+  },
+  "pixel_changes": {
+    "A": 1799,
+    "B": 1764,
+    "C": 1799,
+    "D": 1182,
+    "local1": 1797,
+    "local2": 1798,
+    "local3": 1790
+  },
+  "pixel_repeats": {
+    "A": 0,
+    "B": 35,
+    "C": 0,
+    "D": 617,
+    "local1": 0,
+    "local2": 0,
+    "local3": 0
+  },
+  "longest_repeat_run": {
+    "A": 0,
+    "B": 1,
+    "C": 0,
+    "D": 60,
+    "local1": 0,
+    "local2": 0,
+    "local3": 0
+  }
+}

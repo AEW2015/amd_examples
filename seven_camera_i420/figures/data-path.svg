@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="504" viewBox="0 0 1120 504" role="img" aria-labelledby="title desc">
+<title id="title">Seven camera views over four I420 streams</title>
+<desc id="desc">Four camera pipelines feed one Ethernet mosaic. Two local Bayer streams and a parallel YUV camera share a PCIe ring with that mosaic. The notebook crops four tiles and displays all seven images.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="#9adacc"/></marker>
+  <style>
+    text{font-family:system-ui,sans-serif;fill:#effafa;font-size:18px}
+    .title{font-weight:700;font-size:23px}
+    .tag{fill:#a2e6d5;font-size:15px;letter-spacing:2px;font-weight:600}
+    .hint{font-size:16px;fill:#bed6e2}
+    .node{fill:#1a3c52;stroke:#48758b;stroke-width:1.2}
+    .bus{fill:none;stroke:#9adacc;stroke-width:3;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1120" height="504" rx="18" fill="#0d2536"/>
+<text x="36" y="43" class="tag">01   /   CAPTURE FPGA</text>
+<text x="36" y="233" class="tag">02   /   HOST-FACING FPGA</text>
+<text x="36" y="405" class="tag">03   /   HOST</text>
+<g class="node">
+ <rect x="36" y="64" width="284" height="117" rx="9"/>
+ <rect x="375" y="64" width="314" height="117" rx="9"/>
+ <rect x="748" y="64" width="336" height="117" rx="9"/>
+ <rect x="36" y="253" width="284" height="99" rx="9"/>
+ <rect x="375" y="253" width="314" height="99" rx="9"/>
+ <rect x="748" y="253" width="336" height="99" rx="9"/>
+</g>
+<path class="bus" d="M320 123H368"/><path class="bus" d="M689 123H741"/>
+<path class="bus" d="M917 181V246"/><path class="bus" d="M320 303H368"/>
+<path class="bus" d="M689 303H741"/><path class="bus" d="M917 352V396"/>
+<text x="76" y="103" class="title">Cameras A–D</text>
+<text x="76" y="133">4 × RAW10</text><text x="76" y="158" class="hint">Two samples per beat</text>
+<text x="403" y="103" class="title">Four video paths</text><text x="403" y="133">Bayer → RGB → YUV</text><text x="403" y="158" class="hint">Keep one good tile per input</text>
+<text x="776" y="103" class="title">One I420 mosaic</text><text x="776" y="133">Frame store → packetizer</text><text x="776" y="158" class="hint">Source 0 · four views</text>
+<text x="933" y="221" class="hint">1 GbE</text>
+<text x="61" y="293" class="title">Local 1–3</text><text x="61" y="325">2 × Bayer + parallel YUV</text>
+<text x="403" y="293" class="title">Three I420 writers</text><text x="403" y="325">Sources 1, 2 and 3</text>
+<text x="776" y="293" class="title">PCIe DMA ring</text><text x="776" y="325">Four frame sequences</text>
+<text x="933" y="382" class="hint">PCIe</text>
+<rect x="36" y="421" width="1048" height="57" rx="9" fill="#136159"/>
+<text x="58" y="457" class="title">Seven views</text>
+<text x="262" y="457">Four tiles from source 0</text>
+<text x="566" y="457">+</text><text x="630" y="457">Three full local frames</text>
+</svg>
