@@ -1,0 +1,148 @@
+[
+  {
+    "run": "verified",
+    "metrics": null,
+    "mode": "bars",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "1d8c9fcf085ffbfd13ad39481cfc5214c2ebec5e34bdfee8e9ec247854a2f482",
+    "settings": null
+  },
+  {
+    "run": "verified",
+    "metrics": {
+      "neutral_rgb": [
+        116.0,
+        184.0,
+        87.0
+      ],
+      "neutral_spread": 97.0,
+      "median_luma": 97.37,
+      "p99_peak": 200.0,
+      "clipped_pct": 1.305,
+      "center_clipped_pct": 0.0
+    },
+    "mode": "normal",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "47019e43e3d2b40ad6ae2992c46e8f373ef747249becc60cfd97e2f580407b43",
+    "settings": null
+  },
+  {
+    "run": "verified",
+    "metrics": {
+      "neutral_rgb": [
+        195.0,
+        194.0,
+        195.0
+      ],
+      "neutral_spread": 1.0,
+      "median_luma": 109.9,
+      "p99_peak": 223.0,
+      "clipped_pct": 2.497,
+      "center_clipped_pct": 0.042
+    },
+    "mode": "calibrated",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "e45fd81c919cfc7043a9cb11b151b28a9f2a55b98423781c1539b9af5ddc688d",
+    "settings": {
+      "exposure": 2312,
+      "analog": 932,
+      "red": 413,
+      "green": 247,
+      "blue": 579,
+      "y_offset": 2,
+      "u_offset": 1927,
+      "v_offset": 1997
+    }
+  },
+  {
+    "run": "repeat",
+    "metrics": null,
+    "mode": "bars",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "1d8c9fcf085ffbfd13ad39481cfc5214c2ebec5e34bdfee8e9ec247854a2f482",
+    "settings": null
+  },
+  {
+    "run": "repeat",
+    "metrics": {
+      "neutral_rgb": [
+        116.0,
+        183.0,
+        88.0
+      ],
+      "neutral_spread": 95.0,
+      "median_luma": 97.23,
+      "p99_peak": 199.0,
+      "clipped_pct": 1.304,
+      "center_clipped_pct": 0.0
+    },
+    "mode": "normal",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "11d2c175a056c8cb6ae1dfd6df1c705a17b0acb1e45caf3ab53773198e696c51",
+    "settings": null
+  },
+  {
+    "run": "repeat",
+    "metrics": {
+      "neutral_rgb": [
+        195.0,
+        194.0,
+        193.0
+      ],
+      "neutral_spread": 2.0,
+      "median_luma": 109.76,
+      "p99_peak": 222.0,
+      "clipped_pct": 2.5,
+      "center_clipped_pct": 0.04
+    },
+    "mode": "calibrated",
+    "packets": {
+      "0": 1084,
+      "1": 1084,
+      "2": 1084,
+      "3": 1084
+    },
+    "frame_bytes": 3285360,
+    "sha256": "c7dac9c12d9b3010265a51fc7ce6639d31018717ae4258d7def0902044b34151",
+    "settings": {
+      "exposure": 2312,
+      "analog": 932,
+      "red": 413,
+      "green": 247,
+      "blue": 575,
+      "y_offset": 2,
+      "u_offset": 1929,
+      "v_offset": 1996
+    }
+  }
+]

@@ -7,7 +7,7 @@ Choose a path in Vivado 2026.2. The Tcl generators create editable projects loca
 | Design | Source and instructions | Diagram |
 | --- | --- | --- |
 | Seven cameras, one diagram per FPGA | [Build the pair](boards/README.md#build-from-source) · [KU040 Tcl](boards/ku040/build.tcl) · [SCU200 Tcl](boards/scu200/build.tcl) | [Two-page PDF](boards/seven-camera-i420.pdf) |
-| One four-lane IMX477 on SCU200, catalog IP only | [Build the snapshot project](imx477-ip-only-4lane/README.md#recreate-in-a-new-directory) · [SCU200 Tcl](imx477-ip-only-4lane/build.tcl) | [IMX477 PDF](imx477-ip-only-4lane/imx477-4lane.pdf) |
+| One four-lane IMX477 on SCU200, catalog IP only | [Build the snapshot project](imx477-ip-only-4lane/README.md#recreate-in-a-new-directory) · [SCU200 Tcl](imx477-ip-only-4lane/build.tcl) · [Capture notebook](imx477-ip-only-4lane/IMX477-J31-four-lane.ipynb) | [IMX477 PDF](imx477-ip-only-4lane/imx477-4lane.pdf) |
 
 The two SCU200 projects are separate configurations. Use two CSI-2 data lanes on J31 for the seven-camera pair, or four lanes for the standalone JTAG snapshot project. Both use the SCU200-P 1.1 board preset.
 

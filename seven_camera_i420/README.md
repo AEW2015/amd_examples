@@ -36,12 +36,15 @@ Look for `FRAME_PASS bytes=115200` and six `REJECT_PASS` results. The last comma
 | --- | --- | --- |
 | Trace one frame and damage a packet | [Replay](replay/README.md) | Python or a browser with gzip decompression |
 | Display seven synthetic pictures | [Notebook setup](notebook-live/README.md) · [Notebook](notebook-live/seven-camera-live-i420.ipynb) | Python and [packages](requirements.txt) |
+| Capture IMX477 bars, a normal scene and a calibrated scene | [Setup](vivado/imx477-ip-only-4lane/#run-the-six-step-notebook) · [Six-step notebook](vivado/imx477-ip-only-4lane/IMX477-J31-four-lane.ipynb) | Inspect the saved examples offline. For live stills use an SCU200, four-lane J31 camera and Vivado. |
 | Inspect 20 IP instances in five block designs | [Vivado instructions](vivado/README.md) · [IP settings](vivado/ip-index.csv) | Bash, Tcl 8.6 and Python for offline checks. Licensed Vivado for generation |
 | Inspect a MicroBlaze V UART program | [Software lab](software/README.md) | Bare-metal RISC-V GCC and binutils |
 
 ## What has been tested
 
-Vivado 2026.2 validated the board designs. The [two-board verification notes](vivado/boards/#verification) cover the RTL interfaces, Ethernet records and DMA models. The [four-lane tests](vivado/imx477-ip-only-4lane/#test-before-using-a-camera) cover sensor control, pixel conversion and memory writes. Full synthesis, timing closure and board operation remain unverified for these revisions. Live mode requires a compatible PCR1 device and driver. The repository supplies source generators and simulation fixtures. It omits programming images and the host driver.
+Vivado 2026.2 validated the board designs. The [two-board verification notes](vivado/boards/#verification) cover the RTL interfaces, Ethernet records and DMA models. Full synthesis, timing closure and board operation remain unverified for those two-board revisions. Live seven-camera mode requires a compatible PCR1 device and driver. The repository omits programming images and the host driver.
+
+The [standalone four-lane design](vivado/imx477-ip-only-4lane/#hardware-results) ran on an SCU200 Rev B. Two notebook sessions each captured three I420 stills over JTAG. The standalone design has no PCIe interface.
 
 The introductory exercises use five independent subsystems. Vivado 2026.2 reopened and validated all five with `xcku040-fbva676-1-c` in both roles and digital video inputs. The replay compares a synthetic simulation frame against bytes recovered from host memory. The notebook starts with test cards and has a separate mock live-input test.
 
