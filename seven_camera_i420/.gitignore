@@ -23,3 +23,9 @@ build/
 *.hw/
 *.ip_user_files/
 camera-local.tcl
+vivado/boards/*/project/
+vivado/boards/*/project_new/
+vivado/imx477-ip-only-4lane/project/
+vivado/imx477-ip-only-4lane/imx477_4lane_ip_status.rpt
+vivado/imx477-ip-only-4lane/j31-4lane*.png
+*.i420

@@ -1,0 +1,2 @@
+IMX_VALID 13 catalog IP, no RTL references, J31 RAW12 4 x 450 Mb/s to planar writer, 128-bit memory bus
+IMX_LPDDR5_PRODUCTS_OK

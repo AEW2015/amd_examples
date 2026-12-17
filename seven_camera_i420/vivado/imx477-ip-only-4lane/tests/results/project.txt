@@ -1,0 +1,2 @@
+PASS generated D-PHY, CSI-2 and video bridge at 450 Mb/s per lane, four RX pairs, D-PHY registers at +0x1000
+PASS 13 catalog IP, 0 custom HDL, generated top, 16 pin assignments, CSC 420, memory products and address map

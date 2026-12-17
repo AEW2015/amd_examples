@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# Raspberry Pi Linux IMX477 mode_2028x1080_regs.
+# Copyright (C) 2020, Raspberry Pi (Trading) Ltd
+# Based on Sony imx219 camera driver, Copyright (C) 2019-2020 Raspberry Pi (Trading) Ltd
+# https://github.com/raspberrypi/linux/blob/rpi-6.12.y/drivers/media/i2c/imx477.c
+# 2026-12-16: Exported as register/value pairs for J31 on the SCU200.
+0344 00
+0345 00
+0346 01
+0347 b8
+0348 0f
+0349 d7
+034a 0a
+034b 27
+0900 01
+0901 22
+3c01 03
+3c02 a2
+5748 07
+5749 ff
+574a 00
+574b 00
+7b53 01
+9369 73
+936b 64
+936d 5f
+9304 00
+9305 00
+a2a9 60
+a2b7 00
+0401 00
+0404 00
+0405 20
+0408 00
+0409 00
+040a 00
+040b 00
+040c 0f
+040d d8
+040e 04
+040f 38
+034c 07
+034d ec
+034e 04
+034f 38
+0305 04
+0306 01
+0307 5e
+e04c 00
+e04d 7f
+e04e 00
+e04f 1f
+3f56 01
+3f57 6c

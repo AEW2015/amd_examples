@@ -1,0 +1,6 @@
+set_property PACKAGE_PIN T29 [get_ports b_clk_p]
+set_property PACKAGE_PIN R29 [get_ports b_clk_n]
+set_property PACKAGE_PIN T31 [get_ports {b_data_p[0]}]
+set_property PACKAGE_PIN R31 [get_ports {b_data_n[0]}]
+set_property PACKAGE_PIN R27 [get_ports {b_data_p[1]}]
+set_property PACKAGE_PIN R28 [get_ports {b_data_n[1]}]

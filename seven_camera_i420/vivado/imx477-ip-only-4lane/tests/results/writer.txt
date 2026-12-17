@@ -1,0 +1,1 @@
+PLANAR_WRITER_PASS width=2028 height=1080 active=3285360 written=3300480 slot=3317760 stalls=87804

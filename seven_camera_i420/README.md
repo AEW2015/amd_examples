@@ -6,6 +6,16 @@ Follow uncompressed I420 from a Bayer sensor to a notebook. Four cameras share o
 
 ![Two FPGAs deliver four I420 sources to a notebook with seven views](figures/data-path.svg)
 
+## Open a board design
+
+| Project | What to trace | Diagram |
+| --- | --- | --- |
+| [KU040 transmitter](vivado/boards/ku040/) | Four PCams → one I420 mosaic → 1 GbE | [KU040 SVG](vivado/boards/ku040_catalog.svg) |
+| [SCU200 host](vivado/boards/scu200/) | Two two-lane MIPI cameras and one PMOD camera → LPDDR5 → PCIe, joined by the incoming mosaic | [SCU200 SVG](vivado/boards/scu200_catalog.svg) |
+| [Standalone SCU200 IMX477](vivado/imx477-ip-only-4lane/) | Four-lane J31 RAW12 → Bayer → I420 snapshot in LPDDR5 → JTAG readback | [IMX477 PDF](vivado/imx477-ip-only-4lane/imx477-4lane.pdf) |
+
+Use the [two-board build instructions](vivado/boards/#build-from-source) for seven cameras. Each FPGA has one editable block design. The [two-page PDF](vivado/boards/seven-camera-i420.pdf) shows both. The standalone four-lane project uses 13 catalog blocks and has its own sensor settings. Keep each project's control scripts with its corresponding design.
+
 ## Start without hardware
 
 Extract the ZIP and open `seven_camera_i420/guide.html` in a browser. The pictures, IP index and interactive packet viewer work offline. GitHub displays the Markdown guide directly. To use Git instead, run the following commands from a new working directory.
@@ -31,10 +41,12 @@ Look for `FRAME_PASS bytes=115200` and six `REJECT_PASS` results. The last comma
 
 ## What has been tested
 
-The two projects contain five independent subsystems. Vivado 2026.2 reopened and validated all five with `xcku040-fbva676-1-c` in both roles and digital video inputs. The replay compares a synthetic simulation frame against bytes recovered from host memory. The notebook starts with test cards and has a separate mock live-input test.
+Vivado 2026.2 validated the board designs. The [two-board verification notes](vivado/boards/#verification) cover the RTL interfaces, Ethernet records and DMA models. The [four-lane tests](vivado/imx477-ip-only-4lane/#test-before-using-a-camera) cover sensor control, pixel conversion and memory writes. Full synthesis, timing closure and board operation remain unverified for these revisions. Live mode requires a compatible PCR1 device and driver. The repository supplies source generators and simulation fixtures. It omits programming images and the host driver.
 
-A deployable design still needs physical camera connections, board constraints, a top level, sensor control, buffering, mosaic and packet logic, Ethernet, host integration, timing closure and hardware testing. Live mode requires an existing compatible PCR1 device. The public example contains no board images or driver.
+The introductory exercises use five independent subsystems. Vivado 2026.2 reopened and validated all five with `xcku040-fbva676-1-c` in both roles and digital video inputs. The replay compares a synthetic simulation frame against bytes recovered from host memory. The notebook starts with test cards and has a separate mock live-input test.
 
 ## Contributing to the guide
 
-Edit [GUIDE.md](GUIDE.md) and run `python3 render_guide.py` with `markdown-it-py` 3 or newer installed. Run `python3 render_guide.py --check` to compare the offline guide to its inputs. See the repository [license](../LICENSE). Vivado and its IP catalog are separate tool dependencies.
+Edit [GUIDE.md](GUIDE.md) and run `python3 render_guide.py` with `markdown-it-py` 3 or newer installed. Run `python3 render_guide.py --check` to compare the offline guide to its inputs.
+
+See the [repository license](../LICENSE) and the [sensor source notices](vivado/README.md#sensor-source-notices). Vivado and its IP catalog are separate tool dependencies.

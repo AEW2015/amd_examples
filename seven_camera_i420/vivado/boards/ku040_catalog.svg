@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 2368 1770"
+     preserveAspectRatio="xMidYMid meet"
+     version="1.1"
+     baseProfile="full"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:ev="http://www.w3.org/2001/xml-events"
+     xml:space="preserve">
+<title>ku040_catalog_imp</title>
+<desc>Nlview schematic (SVG)</desc>
+<clipPath id="clippingbbox">
+<rect x="0" y="0" width="2368" height="1770" />
+</clipPath>
+<g stroke="#8bc34a"
+   stroke-width="1"
+   stroke-linecap="butt"
+   stroke-linejoin="miter"
+   stroke-miterlimit="4"
+   stroke-dasharray="none"
+   stroke-dashoffset="0"
+   fill="none"
+   font-family="Helvetica"
+   font-style="normal"
+   font-size="12"
+   writing-mode="lr-tb"
+   cursor="crosshair"
+   clip-path="url(#clippingbbox)">
+<path d="M0 0h2368v1771h-2368z" stroke="none" fill="white" />
+<path d="M175 565l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<g stroke="black" stroke-width="3">
+<path d="M175 565l-7 7h-14v-14h14z" />
+<text x="150" y="565" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_data_n[1:0]</text>
+<path d="M175 545l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 545l-7 7h-14v-14h14z" />
+<text x="150" y="545" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_data_p[1:0]</text>
+<path d="M175 175l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 175l-7 7h-14v-14h14z" />
+<text x="150" y="175" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_data_n[1:0]</text>
+<path d="M175 155l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 155l-7 7h-14v-14h14z" />
+<text x="150" y="155" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_data_p[1:0]</text>
+<path d="M175 1005l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1005l-7 7h-14v-14h14z" />
+<text x="150" y="1005" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_data_n[1:0]</text>
+<path d="M175 985l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 985l-7 7h-14v-14h14z" />
+<text x="150" y="985" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_data_p[1:0]</text>
+<path d="M232 1647h146l3 1l2 1l1 2l1 3v82l-1 3l-1 2l-2 1l-3 1h-146l-3 -1l-2 -1l-1 -2l-1 -3v-82l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="305" y="1645" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">Clock_125MHz</text>
+<text x="305" y="1745" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">Clocking Wizard</text>
+<path d="M215 1666h10v58h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M229 1675h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M227 1668h14v14h-14z" />
+<text x="242" y="1675" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">CLK_IN1_D</text>
+</g>
+<g stroke="#1c1f28" stroke-width="2">
+<path d="M215 1695h10" />
+<path d="M238 1690l8 5l-8 5z" stroke="none" fill="#1c1f28" />
+<text x="247" y="1695" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_in1_n</text>
+<path d="M215 1715h10" />
+<path d="M238 1710l8 5l-8 5z" stroke="none" fill="#1c1f28" />
+<text x="247" y="1715" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_in1_p</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M395 1685h-10" />
+<text x="383" y="1685" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">clk_out1</text>
+<path d="M395 1705h-10" />
+<text x="383" y="1705" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">locked</text>
+</g>
+<g stroke="#575d6c">
+<path d="M232 1647h146" />
+<path d="M378,1647 A6.83537,6.83537 1.61957 0,1 385,1654" />
+<path d="M385 1654v82" />
+<path d="M385,1736 A6.83537,6.83537 1.61957 0,1 378,1743" />
+<path d="M378 1743h-146" />
+<path d="M232,1743 A6.83537,6.83537 1.61957 0,1 225,1736" />
+<path d="M225 1736v-82" />
+<path d="M225,1654 A6.83537,6.83537 1.61957 0,1 232,1647" />
+<path d="M175 1475l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+</g>
+<g stroke="black" stroke-width="3">
+<path d="M175 1475l-7 7h-14v-14h14z" />
+<text x="150" y="1475" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_data_n[1:0]</text>
+<path d="M175 1455l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1455l-7 7h-14v-14h14z" />
+<text x="150" y="1455" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_data_p[1:0]</text>
+<path d="M2002 1227h126l3 1l2 1l1 2l1 3v62l-1 3l-1 2l-2 1l-3 1h-126l-3 -1l-2 -1l-1 -2l-1 -3v-62l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="2065" y="1225" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">Eth1_MDIO</text>
+<text x="2065" y="1305" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">ku040_gigabit_phy_v1_0</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1985 1255h10" />
+<text x="1997" y="1255" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+<path d="M1985 1275h10" />
+<text x="1997" y="1275" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M2145 1255h-10" />
+<text x="2133" y="1255" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">mdc</text>
+<path d="M2145 1275h-10" />
+<text x="2133" y="1275" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">mdio</text>
+</g>
+<g stroke="#575d6c">
+<path d="M2002 1227h126" />
+<path d="M2128,1227 A6.83537,6.83537 1.61957 0,1 2135,1234" />
+<path d="M2135 1234v62" />
+<path d="M2135,1296 A6.83537,6.83537 1.61957 0,1 2128,1303" />
+<path d="M2128 1303h-126" />
+<path d="M2002,1303 A6.83537,6.83537 1.61957 0,1 1995,1296" />
+<path d="M1995 1296v-62" />
+<path d="M1995,1234 A6.83537,6.83537 1.61957 0,1 2002,1227" />
+<path d="M1962 1027h206l3 1l2 1l1 2l1 3v122l-1 3l-1 2l-2 1l-3 1h-206l-3 -1l-2 -1l-1 -2l-1 -3v-122l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="2065" y="1025" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">Eth1_RGMII</text>
+<text x="2065" y="1165" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">ethernet_record_tx_v1_0</text>
+<path d="M1945 1066h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1964 1070v10" />
+<path d="M1959 1075h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1957 1068h14v14h-14z" />
+<text x="1972" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">PACKET</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1945 1095h10" />
+<text x="1957" y="1095" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+<path d="M1945 1115h10" />
+<text x="1957" y="1115" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M2185 1055h-10" />
+<text x="2173" y="1055" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">eth_txd[3:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M2185 1075h-10" />
+<text x="2173" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">eth_txc</text>
+<path d="M2185 1095h-10" />
+<text x="2173" y="1095" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">eth_ctl</text>
+<path d="M2185 1115h-10" />
+<text x="2173" y="1115" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">eth_reset_n</text>
+<path d="M2185 1135h-10" />
+<text x="2173" y="1135" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">sfp_tx_disable</text>
+</g>
+<g stroke="#575d6c">
+<path d="M1962 1027h206" />
+<path d="M2168,1027 A6.83537,6.83537 1.61957 0,1 2175,1034" />
+<path d="M2175 1034v122" />
+<path d="M2175,1156 A6.83537,6.83537 1.61957 0,1 2168,1163" />
+<path d="M2168 1163h-206" />
+<path d="M1962,1163 A6.83537,6.83537 1.61957 0,1 1955,1156" />
+<path d="M1955 1156v-122" />
+<path d="M1955,1034 A6.83537,6.83537 1.61957 0,1 1962,1027" />
+<path d="M1662 1307h186l3 1l2 1l1 2l1 3v142l-1 3l-1 2l-2 1l-3 1h-186l-3 -1l-2 -1l-1 -2l-1 -3v-142l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="1755" y="1305" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">FMC_I2C</text>
+<text x="1755" y="1465" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">pcam_control_v1_0</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1645 1365h10" />
+<text x="1657" y="1365" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+<path d="M1645 1385h10" />
+<text x="1657" y="1385" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">locked</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M1645 1405h10" />
+<text x="1657" y="1405" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">controls[3:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1865 1335h-10" />
+<text x="1853" y="1335" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">scl</text>
+<path d="M1865 1355h-10" />
+<text x="1853" y="1355" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">sda</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M1865 1375h-10" />
+<text x="1853" y="1375" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">sense[1:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1865 1395h-10" />
+<text x="1853" y="1395" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">cam_pwup</text>
+<path d="M1865 1415h-10" />
+<text x="1853" y="1415" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">reset</text>
+<circle cx="1858" cy="1435" r="3" />
+<path d="M1865 1435h-4" />
+<text x="1853" y="1435" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">resetn</text>
+</g>
+<g stroke="#575d6c">
+<path d="M1662 1307h186" />
+<path d="M1848,1307 A6.83537,6.83537 1.61957 0,1 1855,1314" />
+<path d="M1855 1314v142" />
+<path d="M1855,1456 A6.83537,6.83537 1.61957 0,1 1848,1463" />
+<path d="M1848 1463h-186" />
+<path d="M1662,1463 A6.83537,6.83537 1.61957 0,1 1655,1456" />
+<path d="M1655 1456v-142" />
+<path d="M1655,1314 A6.83537,6.83537 1.61957 0,1 1662,1307" />
+<path d="M1352 1307h206l3 1l2 1l1 2l1 3v62l-1 3l-1 2l-2 1l-3 1h-206l-3 -1l-2 -1l-1 -2l-1 -3v-62l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="1455" y="1305" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">FMC_VIO</text>
+<text x="1455" y="1385" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">VIO (Virtual Input/Output)</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1335 1335h10" />
+<text x="1347" y="1335" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M1335 1355h10" />
+<text x="1347" y="1355" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">probe_in0[1:0]</text>
+<path d="M1575 1345h-10" />
+<text x="1563" y="1345" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">probe_out0[3:0]</text>
+</g>
+<g stroke="#575d6c">
+<path d="M1352 1307h206" />
+<path d="M1558,1307 A6.83537,6.83537 1.61957 0,1 1565,1314" />
+<path d="M1565 1314v62" />
+<path d="M1565,1376 A6.83537,6.83537 1.61957 0,1 1558,1383" />
+<path d="M1558 1383h-206" />
+<path d="M1352,1383 A6.83537,6.83537 1.61957 0,1 1345,1376" />
+<path d="M1345 1376v-62" />
+<path d="M1345,1314 A6.83537,6.83537 1.61957 0,1 1352,1307" />
+<path d="M922 997h286l3 1l2 1l1 2l1 3v222l-1 3l-1 2l-2 1l-3 1h-286l-3 -1l-2 -1l-1 -2l-1 -3v-222l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="1065" y="995" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">Mosaic_I420</text>
+<text x="1065" y="1235" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">mosaic_i420_v1_0</text>
+<path d="M1215 1026h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1205 1030v10" />
+<path d="M1200 1035h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1198 1028h14v14h-14z" />
+<text x="1198" y="1035" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">I420</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M905 1025h10" />
+<text x="917" y="1025" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+<path d="M905 1045h10" />
+<text x="917" y="1045" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M905 1065h10" />
+<text x="917" y="1065" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">available_A</text>
+<path d="M905 1085h10" />
+<text x="917" y="1085" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">available_B</text>
+<path d="M905 1105h10" />
+<text x="917" y="1105" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">available_C</text>
+<path d="M905 1125h10" />
+<text x="917" y="1125" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">available_D</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M905 1145h10" />
+<text x="917" y="1145" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">pixels_A[31:0]</text>
+<path d="M905 1165h10" />
+<text x="917" y="1165" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">pixels_B[31:0]</text>
+<path d="M905 1185h10" />
+<text x="917" y="1185" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">pixels_C[31:0]</text>
+<path d="M905 1205h10" />
+<text x="917" y="1205" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">pixels_D[31:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1225 1055h-10" />
+<text x="1213" y="1055" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">snapshot</text>
+<path d="M1225 1075h-10" />
+<text x="1213" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">leased</text>
+<path d="M1225 1095h-10" />
+<text x="1213" y="1095" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">read_A</text>
+<path d="M1225 1115h-10" />
+<text x="1213" y="1115" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">read_B</text>
+<path d="M1225 1135h-10" />
+<text x="1213" y="1135" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">read_C</text>
+<path d="M1225 1155h-10" />
+<text x="1213" y="1155" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">read_D</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M1225 1175h-10" />
+<text x="1213" y="1175" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">read_index[15:0]</text>
+<path d="M1225 1195h-10" />
+<text x="1213" y="1195" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">chroma_read_index[14:0]</text>
+</g>
+<g stroke="#575d6c">
+<path d="M922 997h286" />
+<path d="M1208,997 A6.83537,6.83537 1.61957 0,1 1215,1004" />
+<path d="M1215 1004v222" />
+<path d="M1215,1226 A6.83537,6.83537 1.61957 0,1 1208,1233" />
+<path d="M1208 1233h-286" />
+<path d="M922,1233 A6.83537,6.83537 1.61957 0,1 915,1226" />
+<path d="M915 1226v-222" />
+<path d="M915,1004 A6.83537,6.83537 1.61957 0,1 922,997" />
+<path d="M1372 1007h166l3 1l2 1l1 2l1 3v82l-1 3l-1 2l-2 1l-3 1h-166l-3 -1l-2 -1l-1 -2l-1 -3v-82l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="1455" y="1005" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">PCR1</text>
+<text x="1455" y="1105" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">pcr1_records_v1_0</text>
+<path d="M1355 1026h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1374 1030v10" />
+<path d="M1369 1035h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1367 1028h14v14h-14z" />
+<text x="1382" y="1035" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">I420</text>
+<path d="M1545 1046h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1535 1050v10" />
+<path d="M1530 1055h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1528 1048h14v14h-14z" />
+<text x="1528" y="1055" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">PACKET</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1355 1055h10" />
+<text x="1367" y="1055" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk</text>
+<path d="M1355 1075h10" />
+<text x="1367" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+</g>
+<g stroke="#575d6c">
+<path d="M1372 1007h166" />
+<path d="M1538,1007 A6.83537,6.83537 1.61957 0,1 1545,1014" />
+<path d="M1545 1014v82" />
+<path d="M1545,1096 A6.83537,6.83537 1.61957 0,1 1538,1103" />
+<path d="M1538 1103h-166" />
+<path d="M1372,1103 A6.83537,6.83537 1.61957 0,1 1365,1096" />
+<path d="M1365 1096v-82" />
+<path d="M1365,1014 A6.83537,6.83537 1.61957 0,1 1372,1007" />
+<path d="M532 417h226l3 1l2 1l1 2l1 3v342l-1 3l-1 2l-2 1l-3 1h-226l-3 -1l-2 -1l-1 -2l-1 -3v-342l1 -3l1 -2l2 -1z" stroke="none" fill="#cde5ff" />
+<text x="645" y="415" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">PCam_A</text>
+</g>
+<g stroke="#575d6c" stroke-width="3">
+<path d="M536 422v12" />
+<path d="M530 428h12" />
+</g>
+<g stroke="#575d6c">
+<path d="M528 420h16v16h-16z" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 445h10" />
+<text x="527" y="445" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_125</text>
+<path d="M515 465h10" />
+<text x="527" y="465" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M515 485h10" />
+<text x="527" y="485" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">cam_pwup</text>
+<path d="M515 505h10" />
+<text x="527" y="505" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_clk_p</text>
+<path d="M515 525h10" />
+<text x="527" y="525" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_clk_n</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 545h10" />
+<text x="527" y="545" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_data_p[1:0]</text>
+<path d="M515 565h10" />
+<text x="527" y="565" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_data_n[1:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 585h10" />
+<text x="527" y="585" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_lp0_p</text>
+<path d="M515 605h10" />
+<text x="527" y="605" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_lp0_n</text>
+<path d="M515 625h10" />
+<text x="527" y="625" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_lpclk_p</text>
+<path d="M515 645h10" />
+<text x="527" y="645" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">A_cam_lpclk_n</text>
+<path d="M775 585h-10" />
+<text x="763" y="585" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">available</text>
+<path d="M515 665h10" />
+<text x="527" y="665" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">snapshot</text>
+<path d="M515 685h10" />
+<text x="527" y="685" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">leased</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 705h10" />
+<text x="527" y="705" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_index[15:0]</text>
+<path d="M515 725h10" />
+<text x="527" y="725" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">chroma_read_index[14:0]</text>
+<path d="M775 605h-10" />
+<text x="763" y="605" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">pixels[31:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 745h10" />
+<text x="527" y="745" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_enable</text>
+</g>
+<g stroke="#575d6c">
+<path d="M532 417h226" />
+<path d="M758,417 A6.83537,6.83537 1.61957 0,1 765,424" />
+<path d="M765 424v342" />
+<path d="M765,766 A6.83537,6.83537 1.61957 0,1 758,773" />
+<path d="M758 773h-226" />
+<path d="M532,773 A6.83537,6.83537 1.61957 0,1 525,766" />
+<path d="M525 766v-342" />
+<path d="M525,424 A6.83537,6.83537 1.61957 0,1 532,417" />
+<path d="M532 27h226l3 1l2 1l1 2l1 3v342l-1 3l-1 2l-2 1l-3 1h-226l-3 -1l-2 -1l-1 -2l-1 -3v-342l1 -3l1 -2l2 -1z" stroke="none" fill="#cde5ff" />
+<text x="645" y="25" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">PCam_B</text>
+</g>
+<g stroke="#575d6c" stroke-width="3">
+<path d="M536 32v12" />
+<path d="M530 38h12" />
+</g>
+<g stroke="#575d6c">
+<path d="M528 30h16v16h-16z" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 55h10" />
+<text x="527" y="55" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_125</text>
+<path d="M515 75h10" />
+<text x="527" y="75" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M515 95h10" />
+<text x="527" y="95" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">cam_pwup</text>
+<path d="M515 115h10" />
+<text x="527" y="115" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_clk_p</text>
+<path d="M515 135h10" />
+<text x="527" y="135" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_clk_n</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 155h10" />
+<text x="527" y="155" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_data_p[1:0]</text>
+<path d="M515 175h10" />
+<text x="527" y="175" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_data_n[1:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 195h10" />
+<text x="527" y="195" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_lp0_p</text>
+<path d="M515 215h10" />
+<text x="527" y="215" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_lp0_n</text>
+<path d="M515 235h10" />
+<text x="527" y="235" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_lpclk_p</text>
+<path d="M515 255h10" />
+<text x="527" y="255" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">B_cam_lpclk_n</text>
+<path d="M775 195h-10" />
+<text x="763" y="195" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">available</text>
+<path d="M515 275h10" />
+<text x="527" y="275" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">snapshot</text>
+<path d="M515 295h10" />
+<text x="527" y="295" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">leased</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 315h10" />
+<text x="527" y="315" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_index[15:0]</text>
+<path d="M515 335h10" />
+<text x="527" y="335" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">chroma_read_index[14:0]</text>
+<path d="M775 215h-10" />
+<text x="763" y="215" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">pixels[31:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 355h10" />
+<text x="527" y="355" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_enable</text>
+</g>
+<g stroke="#575d6c">
+<path d="M532 27h226" />
+<path d="M758,27 A6.83537,6.83537 1.61957 0,1 765,34" />
+<path d="M765 34v342" />
+<path d="M765,376 A6.83537,6.83537 1.61957 0,1 758,383" />
+<path d="M758 383h-226" />
+<path d="M532,383 A6.83537,6.83537 1.61957 0,1 525,376" />
+<path d="M525 376v-342" />
+<path d="M525,34 A6.83537,6.83537 1.61957 0,1 532,27" />
+<path d="M532 857h226l3 1l2 1l1 2l1 3v342l-1 3l-1 2l-2 1l-3 1h-226l-3 -1l-2 -1l-1 -2l-1 -3v-342l1 -3l1 -2l2 -1z" stroke="none" fill="#cde5ff" />
+<text x="645" y="855" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">PCam_C</text>
+</g>
+<g stroke="#575d6c" stroke-width="3">
+<path d="M536 862v12" />
+<path d="M530 868h12" />
+</g>
+<g stroke="#575d6c">
+<path d="M528 860h16v16h-16z" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 885h10" />
+<text x="527" y="885" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_125</text>
+<path d="M515 905h10" />
+<text x="527" y="905" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M515 925h10" />
+<text x="527" y="925" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">cam_pwup</text>
+<path d="M515 945h10" />
+<text x="527" y="945" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_clk_p</text>
+<path d="M515 965h10" />
+<text x="527" y="965" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_clk_n</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 985h10" />
+<text x="527" y="985" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_data_p[1:0]</text>
+<path d="M515 1005h10" />
+<text x="527" y="1005" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_data_n[1:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 1025h10" />
+<text x="527" y="1025" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_lp0_p</text>
+<path d="M515 1045h10" />
+<text x="527" y="1045" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_lp0_n</text>
+<path d="M515 1065h10" />
+<text x="527" y="1065" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_lpclk_p</text>
+<path d="M515 1085h10" />
+<text x="527" y="1085" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">C_cam_lpclk_n</text>
+<path d="M775 1025h-10" />
+<text x="763" y="1025" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">available</text>
+<path d="M515 1105h10" />
+<text x="527" y="1105" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">snapshot</text>
+<path d="M515 1125h10" />
+<text x="527" y="1125" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">leased</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 1145h10" />
+<text x="527" y="1145" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_index[15:0]</text>
+<path d="M515 1165h10" />
+<text x="527" y="1165" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">chroma_read_index[14:0]</text>
+<path d="M775 1045h-10" />
+<text x="763" y="1045" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">pixels[31:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 1185h10" />
+<text x="527" y="1185" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_enable</text>
+</g>
+<g stroke="#575d6c">
+<path d="M532 857h226" />
+<path d="M758,857 A6.83537,6.83537 1.61957 0,1 765,864" />
+<path d="M765 864v342" />
+<path d="M765,1206 A6.83537,6.83537 1.61957 0,1 758,1213" />
+<path d="M758 1213h-226" />
+<path d="M532,1213 A6.83537,6.83537 1.61957 0,1 525,1206" />
+<path d="M525 1206v-342" />
+<path d="M525,864 A6.83537,6.83537 1.61957 0,1 532,857" />
+<path d="M532 1327h226l3 1l2 1l1 2l1 3v342l-1 3l-1 2l-2 1l-3 1h-226l-3 -1l-2 -1l-1 -2l-1 -3v-342l1 -3l1 -2l2 -1z" stroke="none" fill="#cde5ff" />
+<text x="645" y="1325" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">PCam_D</text>
+</g>
+<g stroke="#575d6c" stroke-width="3">
+<path d="M536 1332v12" />
+<path d="M530 1338h12" />
+</g>
+<g stroke="#575d6c">
+<path d="M528 1330h16v16h-16z" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 1355h10" />
+<text x="527" y="1355" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">clk_125</text>
+<path d="M515 1375h10" />
+<text x="527" y="1375" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">reset</text>
+<path d="M515 1395h10" />
+<text x="527" y="1395" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">cam_pwup</text>
+<path d="M515 1415h10" />
+<text x="527" y="1415" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_clk_p</text>
+<path d="M515 1435h10" />
+<text x="527" y="1435" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_clk_n</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 1455h10" />
+<text x="527" y="1455" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_data_p[1:0]</text>
+<path d="M515 1475h10" />
+<text x="527" y="1475" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_data_n[1:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 1495h10" />
+<text x="527" y="1495" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_lp0_p</text>
+<path d="M515 1515h10" />
+<text x="527" y="1515" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_lp0_n</text>
+<path d="M515 1535h10" />
+<text x="527" y="1535" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_lpclk_p</text>
+<path d="M515 1555h10" />
+<text x="527" y="1555" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">D_cam_lpclk_n</text>
+<path d="M775 1495h-10" />
+<text x="763" y="1495" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">available</text>
+<path d="M515 1575h10" />
+<text x="527" y="1575" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">snapshot</text>
+<path d="M515 1595h10" />
+<text x="527" y="1595" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">leased</text>
+</g>
+<g stroke="#1c1f28" stroke-width="5">
+<path d="M515 1615h10" />
+<text x="527" y="1615" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_index[15:0]</text>
+<path d="M515 1635h10" />
+<text x="527" y="1635" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">chroma_read_index[14:0]</text>
+<path d="M775 1515h-10" />
+<text x="763" y="1515" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">pixels[31:0]</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M515 1655h10" />
+<text x="527" y="1655" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">read_enable</text>
+</g>
+<g stroke="#575d6c">
+<path d="M532 1327h226" />
+<path d="M758,1327 A6.83537,6.83537 1.61957 0,1 765,1334" />
+<path d="M765 1334v342" />
+<path d="M765,1676 A6.83537,6.83537 1.61957 0,1 758,1683" />
+<path d="M758 1683h-226" />
+<path d="M532,1683 A6.83537,6.83537 1.61957 0,1 525,1676" />
+<path d="M525 1676v-342" />
+<path d="M525,1334 A6.83537,6.83537 1.61957 0,1 532,1327" />
+<path d="M1672 1027h166l3 1l2 1l1 2l1 3v82l-1 3l-1 2l-2 1l-3 1h-166l-3 -1l-2 -1l-1 -2l-1 -3v-82l1 -3l1 -2l2 -1z" stroke="none" fill="#e5c7ff" />
+<text x="1755" y="1025" fill="#1c1f28" stroke-width="0" text-anchor="middle" dy="-1.6">Packet_FIFO</text>
+<text x="1755" y="1125" fill="#575d6c" stroke-width="0" text-anchor="middle" dy="9.6">AXI4-Stream Data FIFO</text>
+<path d="M1655 1046h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1674 1050v10" />
+<path d="M1669 1055h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1667 1048h14v14h-14z" />
+<text x="1682" y="1055" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">S_AXIS</text>
+<path d="M1845 1066h10v18h-10z" stroke="none" fill="#e5c7ff" />
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<path d="M1835 1070v10" />
+<path d="M1830 1075h10" />
+</g>
+<g stroke="#1c1f28">
+<path d="M1828 1068h14v14h-14z" />
+<text x="1828" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" text-anchor="end" dy="3.66667">M_AXIS</text>
+</g>
+<g stroke="#1c1f28" stroke-width="3">
+<circle cx="1662" cy="1075" r="3" />
+<path d="M1655 1075h4" />
+<text x="1667" y="1075" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">s_axis_aresetn</text>
+<path d="M1655 1095h10" />
+<text x="1667" y="1095" fill="#1c1f28" stroke-width="0" font-size="10" dy="3.66667">s_axis_aclk</text>
+</g>
+<g stroke="#575d6c">
+<path d="M1672 1027h166" />
+<path d="M1838,1027 A6.83537,6.83537 1.61957 0,1 1845,1034" />
+<path d="M1845 1034v82" />
+<path d="M1845,1116 A6.83537,6.83537 1.61957 0,1 1838,1123" />
+<path d="M1838 1123h-166" />
+<path d="M1672,1123 A6.83537,6.83537 1.61957 0,1 1665,1116" />
+<path d="M1665 1116v-82" />
+<path d="M1665,1034 A6.83537,6.83537 1.61957 0,1 1672,1027" />
+<path d="M2225 1055v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+</g>
+<g stroke="black" stroke-width="3">
+<path d="M2225 1055v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1055" fill="#1c1f28" stroke-width="0" dy="4.4">eth_txd[3:0]</text>
+<path d="M175 525l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+</g>
+<g stroke="black">
+<path d="M175 525l-7 7h-14v-14h14z" />
+<text x="150" y="525" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_clk_n</text>
+<path d="M175 505l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 505l-7 7h-14v-14h14z" />
+<text x="150" y="505" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_clk_p</text>
+<path d="M175 645l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 645l-7 7h-14v-14h14z" />
+<text x="150" y="645" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_lpclk_n</text>
+<path d="M175 625l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 625l-7 7h-14v-14h14z" />
+<text x="150" y="625" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_lpclk_p</text>
+<path d="M175 605l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 605l-7 7h-14v-14h14z" />
+<text x="150" y="605" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_lp0_n</text>
+<path d="M175 585l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 585l-7 7h-14v-14h14z" />
+<text x="150" y="585" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">A_cam_lp0_p</text>
+<path d="M175 135l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 135l-7 7h-14v-14h14z" />
+<text x="150" y="135" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_clk_n</text>
+<path d="M175 115l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 115l-7 7h-14v-14h14z" />
+<text x="150" y="115" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_clk_p</text>
+<path d="M175 255l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 255l-7 7h-14v-14h14z" />
+<text x="150" y="255" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_lpclk_n</text>
+<path d="M175 235l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 235l-7 7h-14v-14h14z" />
+<text x="150" y="235" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_lpclk_p</text>
+<path d="M175 215l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 215l-7 7h-14v-14h14z" />
+<text x="150" y="215" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_lp0_n</text>
+<path d="M175 195l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 195l-7 7h-14v-14h14z" />
+<text x="150" y="195" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">B_cam_lp0_p</text>
+<path d="M175 965l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 965l-7 7h-14v-14h14z" />
+<text x="150" y="965" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_clk_n</text>
+<path d="M175 945l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 945l-7 7h-14v-14h14z" />
+<text x="150" y="945" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_clk_p</text>
+<path d="M175 1085l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1085l-7 7h-14v-14h14z" />
+<text x="150" y="1085" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_lpclk_n</text>
+<path d="M175 1065l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1065l-7 7h-14v-14h14z" />
+<text x="150" y="1065" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_lpclk_p</text>
+<path d="M175 1045l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1045l-7 7h-14v-14h14z" />
+<text x="150" y="1045" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_lp0_n</text>
+<path d="M175 1025l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1025l-7 7h-14v-14h14z" />
+<text x="150" y="1025" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">C_cam_lp0_p</text>
+<path d="M175 1435l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1435l-7 7h-14v-14h14z" />
+<text x="150" y="1435" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_clk_n</text>
+<path d="M175 1415l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1415l-7 7h-14v-14h14z" />
+<text x="150" y="1415" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_clk_p</text>
+<path d="M175 1555l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1555l-7 7h-14v-14h14z" />
+<text x="150" y="1555" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_lpclk_n</text>
+<path d="M175 1535l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1535l-7 7h-14v-14h14z" />
+<text x="150" y="1535" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_lpclk_p</text>
+<path d="M175 1515l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1515l-7 7h-14v-14h14z" />
+<text x="150" y="1515" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_lp0_n</text>
+<path d="M175 1495l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1495l-7 7h-14v-14h14z" />
+<text x="150" y="1495" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">D_cam_lp0_p</text>
+<path d="M2225 1195v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1195v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1195" fill="#1c1f28" stroke-width="0" dy="4.4">cam_pwup</text>
+<path d="M175 1695l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1695l-7 7h-14v-14h14z" />
+<text x="150" y="1695" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">clk_n</text>
+<path d="M175 1715l-7 7h-14v-14h14z" stroke="none" fill="#ddd4d0" />
+<path d="M175 1715l-7 7h-14v-14h14z" />
+<text x="150" y="1715" fill="#1c1f28" stroke-width="0" text-anchor="end" dy="4.4">clk_p</text>
+<path d="M2225 1095v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1095v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1095" fill="#1c1f28" stroke-width="0" dy="4.4">eth_ctl</text>
+<path d="M2225 1255v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1255v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1255" fill="#1c1f28" stroke-width="0" dy="4.4">eth_mdc</text>
+<path d="M2225 1275l7 -7h9l7 7l-7 7h-9z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1275l7 -7h9l7 7l-7 7h-9z" />
+<text x="2252" y="1275" fill="#1c1f28" stroke-width="0" dy="4.4">eth_mdio</text>
+<path d="M2225 1115v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1115v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1115" fill="#1c1f28" stroke-width="0" dy="4.4">eth_reset_n</text>
+<path d="M2225 1075v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1075v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1075" fill="#1c1f28" stroke-width="0" dy="4.4">eth_txc</text>
+<path d="M2225 1335l7 -7h9l7 7l-7 7h-9z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1335l7 -7h9l7 7l-7 7h-9z" />
+<text x="2252" y="1335" fill="#1c1f28" stroke-width="0" dy="4.4">scl</text>
+<path d="M2225 1355l7 -7h9l7 7l-7 7h-9z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1355l7 -7h9l7 7l-7 7h-9z" />
+<text x="2252" y="1355" fill="#1c1f28" stroke-width="0" dy="4.4">sda</text>
+<path d="M2225 1135v-7h14l7 7l-7 7h-14z" stroke="none" fill="#ddd4d0" />
+<path d="M2225 1135v-7h14l7 7l-7 7h-14z" />
+<text x="2250" y="1135" fill="#1c1f28" stroke-width="0" dy="4.4">sfp_tx_disable</text>
+</g>
+<g>
+<path d="M775 585h100v480h30" />
+</g>
+<g stroke-width="3">
+<path d="M775 605h50v540h80" />
+</g>
+<g>
+<path d="M175 525h340" />
+<path d="M175 505h340" />
+</g>
+<g stroke-width="3">
+<path d="M175 565h340" />
+<path d="M175 545h340" />
+</g>
+<g>
+<path d="M175 645h340" />
+<path d="M175 625h340" />
+<path d="M175 605h340" />
+<path d="M175 585h340" />
+<path d="M775 195h110v890h20" />
+</g>
+<g stroke-width="3">
+<path d="M775 215h70v950h60" />
+</g>
+<g>
+<path d="M175 135h340" />
+<path d="M175 115h340" />
+</g>
+<g stroke-width="3">
+<path d="M175 175h340" />
+<path d="M175 155h340" />
+</g>
+<g>
+<path d="M175 255h340" />
+<path d="M175 235h340" />
+<path d="M175 215h340" />
+<path d="M175 195h340" />
+<path d="M775 1025h40v80h90" />
+</g>
+<g stroke-width="3">
+<path d="M775 1045h20v140h110" />
+</g>
+<g>
+<path d="M175 965h340" />
+<path d="M175 945h340" />
+</g>
+<g stroke-width="3">
+<path d="M175 1005h340" />
+<path d="M175 985h340" />
+</g>
+<g>
+<path d="M175 1085h340" />
+<path d="M175 1065h340" />
+<path d="M175 1045h340" />
+<path d="M175 1025h340" />
+<path d="M395 1685h20v-1630h100" />
+<path d="M415 1355h100" />
+<path d="M415 1245h440" />
+<path d="M853 1243h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1355 1055h-50v280h30" />
+<path d="M1305 1275h300" />
+<path d="M1603 1243h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1603 1273h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1945 1095h-30v160h70" />
+<path d="M415 885h100" />
+<path d="M415 445h100" />
+<path d="M413 1353h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M413 1243h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M413 883h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M413 443h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M905 1025h-50v270h450" />
+<path d="M1303 1273h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1303 1293h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1655 1095h-50v270h40" />
+<path d="M1605 1245h310" />
+<path d="M1913 1243h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M395 1705h1230v-320h20" />
+<path d="M775 1495h60v-370h70" />
+</g>
+<g stroke-width="3">
+<path d="M775 1515h110v-310h20" />
+</g>
+<g>
+<path d="M175 1435h340" />
+<path d="M175 1415h340" />
+</g>
+<g stroke-width="3">
+<path d="M175 1475h340" />
+<path d="M175 1455h340" />
+</g>
+<g>
+<path d="M175 1555h340" />
+<path d="M175 1535h340" />
+<path d="M175 1515h340" />
+<path d="M175 1495h340" />
+<path d="M2145 1255h80" />
+<path d="M2185 1095h40" />
+<path d="M2185 1115h40" />
+<path d="M2185 1075h40" />
+</g>
+<g stroke-width="3">
+<path d="M2185 1055h40" />
+</g>
+<g>
+<path d="M2185 1135h40" />
+<path d="M515 95h-50v1300h50" />
+<path d="M465 485h50" />
+<path d="M465 925h50" />
+<path d="M465 1295h330v20h520v-50h610" />
+<path d="M1923 1263h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M463 483h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M463 923h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M463 1293h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1865 1395h60v-200h300" />
+<path d="M515 75h-40v1300h40" />
+<path d="M475 465h40" />
+<path d="M475 905h40" />
+<path d="M475 1255h390" />
+<path d="M863 1253h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M473 463h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M473 903h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M473 1253h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M905 1045h-40v260h430v-230h60" />
+<path d="M1295 1255h610" />
+<path d="M1903 1273h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1903 1253h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1293 1253h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1865 1415h40v-300h40" />
+<path d="M1905 1275h80" />
+<path d="M1655 1075h-30v160h270v200h-30" />
+</g>
+<g stroke-width="3">
+<path d="M1335 1355h-20v60h300v-140h270v100h-20" />
+<path d="M1575 1345h20v60h50" />
+</g>
+<g stroke="#94979a" stroke-width="4">
+<path d="M1225 1035h130" />
+</g>
+<g stroke-width="3">
+<path d="M515 335h-90v1300h90" />
+<path d="M425 725h90" />
+<path d="M425 1165h90" />
+<path d="M425 1285h820v-90h-20" />
+<path d="M422 722h7v7h-7z" stroke="none" fill="#8bc34a" />
+<path d="M422 1162h7v7h-7z" stroke="none" fill="#8bc34a" />
+<path d="M422 1282h7v7h-7z" stroke="none" fill="#8bc34a" />
+</g>
+<g>
+<path d="M515 295h-70v1300h70" />
+<path d="M445 685h70" />
+<path d="M445 815h830v260h-50" />
+<path d="M445 1125h70" />
+<path d="M443 683h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M443 813h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M443 1123h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M515 745h-20v50h770v300h-40" />
+<path d="M515 355h-30v450h800v310h-60" />
+<path d="M515 1185h-20v80h790v-130h-60" />
+<path d="M515 1655h-20v-380h780v-120h-50" />
+</g>
+<g stroke-width="3">
+<path d="M515 315h-80v1300h80" />
+<path d="M435 705h80" />
+<path d="M435 825h820v350h-30" />
+<path d="M435 1145h80" />
+<path d="M432 702h7v7h-7z" stroke="none" fill="#8bc34a" />
+<path d="M432 822h7v7h-7z" stroke="none" fill="#8bc34a" />
+<path d="M432 1142h7v7h-7z" stroke="none" fill="#8bc34a" />
+</g>
+<g>
+<path d="M515 275h-60v1300h60" />
+<path d="M455 665h60" />
+<path d="M455 1105h60" />
+<path d="M455 1235h350v-270h440v90h-20" />
+<path d="M453 663h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M453 1103h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M453 1233h5v5h-5z" stroke="none" fill="#8bc34a" />
+<path d="M1865 1335h360" />
+<path d="M1865 1355h360" />
+<path d="M2145 1275h80" />
+</g>
+<g stroke="#94979a" stroke-width="4">
+<path d="M1555 1055h100" />
+<path d="M1855 1075h90" />
+</g>
+<g>
+<path d="M175 1695h40" />
+<path d="M175 1715h40" />
+</g>
+</g>
+</svg>

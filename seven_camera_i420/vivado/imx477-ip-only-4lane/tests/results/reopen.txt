@@ -1,0 +1,15 @@
+IMX_VALID 13 catalog IP, no RTL references, J31 RAW12 4 x 450 Mb/s to planar writer, 128-bit memory bus
+IMX_OPEN imx477_ip_only_4lane imx477_ip_only_4lane_wrapper
+ imx477_ip_only_4lane_Bayer_RGB_0     | Up-to-date | No changes required
+ imx477_ip_only_4lane_Controls_0      | Up-to-date | No changes required
+ imx477_ip_only_4lane_Frame_Bus_0     | Up-to-date | No changes required
+ imx477_ip_only_4lane_Host_JTAG_0     | Up-to-date | No changes required
+ imx477_ip_only_4lane_J31_CSI2_0      | Up-to-date | No changes required
+ imx477_ip_only_4lane_LPDDR5_0        | Up-to-date | No changes required
+ imx477_ip_only_4lane_RAW12_Video_0   | Up-to-date | No changes required
+ imx477_ip_only_4lane_RGB_to_YUV420_0 | Up-to-date | No changes required
+ imx477_ip_only_4lane_Sensor_Clocks_0 | Up-to-date | No changes required
+ imx477_ip_only_4lane_Sensor_GPIO_0   | Up-to-date | No changes required
+ imx477_ip_only_4lane_Sensor_IIC_0    | Up-to-date | No changes required
+ imx477_ip_only_4lane_System_Reset_0  | Up-to-date | No changes required
+ imx477_ip_only_4lane_Write_I420_0    | Up-to-date | No changes required

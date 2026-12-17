@@ -1,0 +1,1 @@
+CSC420_PASS 12-bit VPSS, 6 frames of 2028 x 8, 48672 pairs, 8852 stalled cycles

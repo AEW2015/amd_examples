@@ -1,0 +1,23 @@
+# Shared 200 MHz system reference for the board clock wizard and camera.
+set_property PACKAGE_PIN V28 [get_ports sys_diff_clock_clk_p]
+set_property PACKAGE_PIN U28 [get_ports sys_diff_clock_clk_n]
+set_property IOSTANDARD LVDS [get_ports {sys_diff_clock_clk_p sys_diff_clock_clk_n}]
+# Clocking Wizard constrains this differential input at 200 MHz.
+# SCU200 RevB1 MIPI 1 (J31), bank 45. D-PHY IP supplies the MIPI I/O mode.
+set_property PACKAGE_PIN Y27 [get_ports a_clk_p]
+set_property PACKAGE_PIN Y28 [get_ports a_clk_n]
+set_property PACKAGE_PIN U26 [get_ports {a_data_p[0]}]
+set_property PACKAGE_PIN T26 [get_ports {a_data_n[0]}]
+set_property PACKAGE_PIN Y29 [get_ports {a_data_p[1]}]
+set_property PACKAGE_PIN Y30 [get_ports {a_data_n[1]}]
+set_property PACKAGE_PIN AJ28 [get_ports camera_power]
+set_property PACKAGE_PIN AM29 [get_ports camera_sda]
+set_property PACKAGE_PIN AM28 [get_ports camera_scl]
+set_property IOSTANDARD LVCMOS33 [get_ports {camera_power camera_sda camera_scl}]
+set_property PACKAGE_PIN AK28 [get_ports camera_aux]
+set_property IOSTANDARD LVCMOS33 [get_ports camera_aux]
+set_property PACKAGE_PIN AJ27 [get_ports camera_power2]
+set_property PACKAGE_PIN AK27 [get_ports camera_aux2]
+set_property PACKAGE_PIN AL26 [get_ports camera_sda2]
+set_property PACKAGE_PIN AK26 [get_ports camera_scl2]
+set_property IOSTANDARD LVCMOS33 [get_ports {camera_power2 camera_aux2 camera_sda2 camera_scl2}]

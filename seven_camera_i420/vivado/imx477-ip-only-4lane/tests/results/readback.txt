@@ -1,0 +1,1 @@
+READBACK_PASS pre-write four-lane guard, per-lane wrap and stalls, two word orders, 3240 bursts each, Y/U/V, CRC, FIFO, SoT, timeout, cleanup

@@ -1,4 +1,17 @@
-# Five camera subsystem diagrams for Vivado
+# Camera projects for Vivado
+
+## Build the board designs
+
+Choose a path in Vivado 2026.2. The Tcl generators create editable projects locally. The branch includes the sources, diagrams, constraints and tests.
+
+| Design | Source and instructions | Diagram |
+| --- | --- | --- |
+| Seven cameras, one diagram per FPGA | [Build the pair](boards/README.md#build-from-source) · [KU040 Tcl](boards/ku040/build.tcl) · [SCU200 Tcl](boards/scu200/build.tcl) | [Two-page PDF](boards/seven-camera-i420.pdf) |
+| One four-lane IMX477 on SCU200, catalog IP only | [Build the snapshot project](imx477-ip-only-4lane/README.md#recreate-in-a-new-directory) · [SCU200 Tcl](imx477-ip-only-4lane/build.tcl) | [IMX477 PDF](imx477-ip-only-4lane/imx477-4lane.pdf) |
+
+The two SCU200 projects are separate configurations. Use two CSI-2 data lanes on J31 for the seven-camera pair, or four lanes for the standalone JTAG snapshot project. Both use the SCU200-P 1.1 board preset.
+
+## Five camera subsystem diagrams
 
 Follow a pair of pixels through each diagram and identify what must drive its external ports. The recipes create two part-based projects with five **independent** block designs. They stop at validation. A complete camera system still needs board logic, software and implementation.
 
@@ -56,4 +69,11 @@ pcie_quad CATALOG_QUAD_NAME
 
 Each sensor entry requests MIPI CSI-2 RX Subsystem 6.0 with a 200 MHz D-PHY reference, two lanes and two pixels per transfer. Use positive package balls and a numeric bank. The RAW12 example selects 900 Mb/s per lane and RAW10 selects 912 Mb/s. The optional PCIe value selects the transceiver quad. Check pin legality, clock resources and IP availability locally. Keep this file and generated projects private.
 
-Add device constraints in a separate board project after connecting a parent wrapper. The examples leave physical I/O, clocks, reset sequencing, tile composition, frame storage, record formatting, MAC, host software and timing closure to that project. In particular, video TLAST ends a line and packet TLAST ends a packet. A formatter must create the new boundaries.
+The five exercises leave physical I/O, clocks, reset sequencing, tile composition, frame storage, record formatting and MAC integration to the board designs. For example, video TLAST ends a line and packet TLAST ends a packet. Trace the new boundaries in the [KU040 packetizer](boards/ku040/rtl/pcr1_records.sv).
+
+## Sensor source notices
+
+The following files carry [GPL-2.0-only](GPL-2.txt) notices. The [repository license](../../LICENSE) applies to the original example code unless a file identifies another license.
+
+- The IMX477 register tables in the [two-lane controls](boards/scu200/control/) and [four-lane controls](imx477-ip-only-4lane/control/) come from the Raspberry Pi Linux IMX477 driver. The tables are `common.regs` and `2028x1080.regs`. The four-lane common table changes PHY timing, lane count and the PLL output divider.
+- The [PCam sensor script](boards/ku040/control/sensor.tcl) adapts the Linux OV5647 register table for the KU040.

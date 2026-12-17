@@ -10,7 +10,9 @@ All commands run from `seven_camera_i420/`. Open `guide.html` after downloading 
 
 Trace camera B with a finger. It shares a capture FPGA with A, C and D. Each contributes a tile to one mosaic. The design goal is to carry that mosaic over Gigabit Ethernet to the host-facing FPGA, where three local cameras join it. PCIe carries **four independent frame sequences** to the computer. The notebook splits the first one into four tiles.
 
-The picture shows the target system. The public projects implement separate video, packet and PCIe subsystems. You can validate the interfaces in Vivado and replay saved simulation data without a camera. Connecting the subsystems, implementing the board logic and bringing up physical links are separate tasks.
+The exercises below use five small diagrams so you can inspect one interface at a time. To see the same camera system wired across two FPGAs, open the [two-page board diagram](vivado/boards/seven-camera-i420.pdf) and follow the [board project instructions](vivado/boards/README.md). Trace a tile from **PCam_A** through **Mosaic_I420** to **Eth1_RGMII**. On the second page, find **J17_and_DMA** and follow it to **USB4_PCIe**. The board project uses a PCIe hard endpoint with a custom DMA engine. The PCIe exercise below uses XDMA.
+
+For a single camera, open the [four-lane IMX477 diagram](vivado/imx477-ip-only-4lane/imx477-4lane.pdf) and [project guide](vivado/imx477-ip-only-4lane/README.md). Count the four data pairs at J31 and follow **Write_I420** to LPDDR5. This project reads stills through JTAG. The seven-camera system keeps J31 in two-lane mode and uses PCIe.
 
 **Predict the load.** At 30 frames per second, a padded mosaic with 3,133,440 bytes per frame needs about 752 Mb/s of image data before packet overhead. Four such streams need about 376 MB/s in aggregate. Explain why the three local sources join after the Ethernet link.
 

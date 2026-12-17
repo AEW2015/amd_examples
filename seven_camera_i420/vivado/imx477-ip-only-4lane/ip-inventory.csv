@@ -1,0 +1,14 @@
+Instance,Catalog name,IP version,JTAG base
+J31_CSI2,mipi_csi2_rx_subsystem,6.0,0x41000000
+RAW12_Video,axis_subset_converter,1.1,
+Bayer_RGB,v_demosaic,1.1,0x42000000
+RGB_to_YUV420,v_proc_ss,2.3,0x43000000
+Write_I420,v_frmbuf_wr,3.1,0x44000000
+Host_JTAG,jtag_axi,1.2,
+Controls,smartconnect,1.0,
+Sensor_IIC,axi_iic,2.1,0x40800000
+Sensor_GPIO,axi_gpio,2.0,0x40000000
+Frame_Bus,smartconnect,1.0,
+LPDDR5,lpddrmc,1.0,0x80000000
+Sensor_Clocks,clk_wiz,6.0,
+System_Reset,proc_sys_reset,5.0,

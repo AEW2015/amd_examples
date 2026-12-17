@@ -1,0 +1,1 @@
+PASS IMX477 AXI IIC model, 394 table writes, four RAW12 lanes at 450 Mb/s, 21 standby readbacks, six rejected lane/PLL/timing/rate faults, stream ON/OFF, NACK, arbitration, malformed reads, timeout and wrong ID
